@@ -112,10 +112,24 @@ crude-oil-bayesian-risk-modeling/
    pip install -r requirements.txt
    ```
 
-3. **Configure API Keys:**
+3. **Obtain & Configure Free API Keys:**
+   Both data sources provide free API keys for research and educational use:
+   - **FRED API Key (Federal Reserve Bank of St. Louis):**
+     1. Create or log into a free account at [fredaccount.stlouisfed.org](https://fredaccount.stlouisfed.org/login/secure/).
+     2. Navigate to **My Account** $\rightarrow$ **API Keys** (or visit [fred.stlouisfed.org/docs/api/api_key.html](https://fred.stlouisfed.org/docs/api/api_key.html)) and click **Request API Key**.
+     3. Enter a brief description (e.g., *"Academic quantitative risk modeling research"*) to generate your key immediately.
+   - **EIA API v2 Key (U.S. Energy Information Administration):**
+     1. Visit the EIA Open Data registration page at [eia.gov/opendata/register.php](https://www.eia.gov/opendata/register.php).
+     2. Enter your name and email address and submit the form.
+     3. Your personal API key will be sent directly to your email within minutes.
+
+   Once you have both keys, copy the template and paste them into your local `.env` file:
    ```bash
    cp .env.example .env
-   # Add your free FRED and EIA v2 API keys in .env
+   ```
+   ```env
+   EIA_API_KEY=your_eia_api_key_here
+   FRED_API_KEY=your_fred_api_key_here
    ```
 
 4. **Run Notebooks in Sequence:**
